@@ -34,7 +34,7 @@
     "@babel/preset-typescript": "^7.24.7",
     "@rollup/plugin-typescript": "^12.1.4",
     "@types/bun": "^1.1.1",
-    "@types/jest": "^29.5.14",
+    "@types/jest": "^30.0.0",
     "@types/node": "^24.0.14",
     "@types/pg": "^8.11.2",
     "babel-jest": "^29.7.0",
